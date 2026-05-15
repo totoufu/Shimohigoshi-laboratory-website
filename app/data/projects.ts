@@ -232,5 +232,40 @@ export const projects: Project[] = [
       "/images/7_page-0001-1024x720.jpg",
       "/images/8_page-0001_reduced-1024x724.jpg"
     ]
+  },
+  {
+    id: "09",
+    title: "The Gateプロジェクト",
+    year: "2025",
+    category: "Research Project",
+    location: "法政大学",
+    collaborators: "下吹越研究室",
+    image: "/images/gate/imgi_1_rectangle_large_type_2_b26b0205337aa53382681f4523cd6d2e.png",
+    description: "2025年度の「五感の建築」研究会では、コルビュジエの空間思想に宿る「五感」のあり方を読み解くために、彼の作品に散りばめられた要素を横断的に抽出し、それらをひとつの体験の器（Gate）として再構成することを試みました。門という最小限の空間装置＝Gateを舞台に、コルビュジエが生涯を通じて追求した秩序・光・形・身体尺度といった諸要素を重ね合わせることで、五感が応答する構造を可視化しようとしたプロジェクトです。",
+    content: [
+      "2025年度の「五感の建築」研究会では、コルビュジエの空間思想に宿る「五感」のあり方を読み解くために、彼の作品に散りばめられた要素を横断的に抽出し、それらをひとつの体験の器として再構成することに試みた。",
+      "その器として選定したものは、フランス・リヨン郊外にあるラ・トゥーレット修道院の入口に置かれた正方形の門である。わたしたちは、門という最小限の空間装置=Gateを舞台に、コルビュジエが生涯を通じて追求した秩序・光・形・身体尺度といった諸要素を重ね合わせることで、五感が応答する構造を可視化しようとしたのである。",
+      "本プロジェクトでは、Gateを1/10模型として制作し、五感を媒介に建築を読み解くための新たなメディアとした。",
+      "Gate1 『光』：コルビュジエの建築を特徴づける「採光」の感覚に注目。ロンシャンの礼拝堂に見られる“メガホン”状の開口部と、ラ・トゥーレット修道院の窓割をGate内部で連結し、モデュロールの感覚によってつなぎ直す空間操作を試みた。",
+      "Gate2 『自然』：詩画集「直角の詩」より絵画的表現を抽出し、影として投影することで感覚としての自然観を可視化した。太陽光の角度や方位を固定し、光によって運動が与えられる自然的表現の形態を提示した。",
+      "Gate3 『身体尺度』：モデュロールが建築の背後に潜ませている「身体性」そのものを抽出し、三次元的な座標としてフレームを構築した。人間の行為の可能性を示す「軌跡」としての構造体の提示である。",
+      "Gate4 『アーキタイプ』：コルビュジエが繰り返し引用した建築要素を「コルビュジエのアーキタイプ」として抽出し、ラ・トゥーレット修道院の門へはめ込んで再構成した。"
+    ],
+    images: [
+      "/images/gate/imgi_1_rectangle_large_type_2_b26b0205337aa53382681f4523cd6d2e.png",
+      "/images/gate/imgi_3_1778829038-tkVCu9SLO1jesB4Gv5l6Wndg.jpg",
+      "/images/gate/imgi_4_1766821567-qjOMutRGXvYsZxyfb5EBizpW.jpg",
+      "/images/gate/imgi_5_1766461636-qxKzHycdutskr6QCRbL7G3e9.jpg",
+      "/images/gate/imgi_6_1766462142-CdBDYkj0zUHI4n8ZrxtTmiwL.jpg",
+      "/images/gate/imgi_7_1766462255-oR9UVGTdJFl7yisAECjN0H1v.jpg",
+      "/images/gate/imgi_8_1778510312-ib60tjMwVFXGDTgJzcNxSEdA.jpg",
+      "/images/gate/imgi_9_1775543598-sZvoXkKlhtIcuPzgfjdNO9bR.jpg",
+      "/images/gate/imgi_10_1775543598-TcUu3hJrnDy6OCemodxsRw14.jpg",
+      "/images/gate/imgi_11_1777380725-dn9RYNyzF3TMwjahbVleH0Pp.png",
+      "/images/gate/imgi_12_1778209564-LM6crzXyBIlsQ8gTUO0ApfHq.png",
+      "/images/gate/imgi_13_1778209545-QdzCkJfLg4Fxj2i9PSsM3Z7t.png",
+      "/images/gate/imgi_14_1775529501-5W69UCbv0k2cjyAJd784YQHe.jpg",
+      "/images/gate/imgi_15_1775529501-zZuHXYqod7jtKmlDIrJ3cis5.jpg"
+    ]
   }
 ]

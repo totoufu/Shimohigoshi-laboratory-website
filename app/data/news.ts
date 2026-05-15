@@ -8,6 +8,20 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: "05",
+    date: "2025 / 05",
+    title: "The Gateプロジェクト ー2025年度研究報告を公開しました",
+    tag: "Research",
+    href: "https://note.com/hosei_shimolab/n/n671f9cf978a6"
+  },
+  {
+    id: "06",
+    date: "2025 / 04",
+    title: "2025年度研究報告 はじめに を公開しました",
+    tag: "Research",
+    href: "https://note.com/hosei_shimolab/n/n5b8e7b58685f"
+  },
+  {
     id: "01",
     date: "2025 / 05",
     title: "下吹越研究室のWebサイトをリニューアルしました",
