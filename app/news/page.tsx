@@ -44,7 +44,7 @@ const tags = ["All", "Publication", "Award", "Event", "Lecture", "Exhibition", "
 
 export default function NewsPage() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-transparent text-foreground">
       <Navigation />
 
       {/* Page header */}

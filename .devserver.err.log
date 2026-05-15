@@ -1,0 +1,114 @@
+⚠ Port 3000 is in use by process 16128, using available port 3001 instead.
+[browser] Image with src "/images/project-03.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_0z41kha._.js:2477:13)
+[browser] Image with src "http://localhost:3001/images/project-zag.png" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_0z41kha._.js:2477:13)
+[browser] Image with src "http://localhost:3001/images/project-zollinger-arch.png" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_0z41kha._.js:2477:13)
+[browser] Image with src "http://localhost:3001/images/project-ojizo.png" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_0z41kha._.js:2477:13)
+[browser] Image with src "http://localhost:3001/images/project-aalto.png" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_0z41kha._.js:2477:13)
+⨯ ReferenceError: Image is not defined
+    at <unknown> (app\page.tsx:205:20)
+    at Array.map (<anonymous>)
+    at HomePage (app\page.tsx:201:29)
+  203 |               <Link href={project.href} className="block">
+  204 |                 <div className="relative aspect-[4/3] overflow-hidden bg-secondary mb-5 b...
+> 205 |                   <Image
+      |                    ^
+  206 |                     src={project.image}
+  207 |                     alt={project.title}
+  208 |                     fill {
+  digest: '1230590368'
+}
+⨯ ReferenceError: Image is not defined
+    at <unknown> (app\page.tsx:205:20)
+    at Array.map (<anonymous>)
+    at HomePage (app\page.tsx:201:29)
+  203 |               <Link href={project.href} className="block">
+  204 |                 <div className="relative aspect-[4/3] overflow-hidden bg-secondary mb-5 b...
+> 205 |                   <Image
+      |                    ^
+  206 |                     src={project.image}
+  207 |                     alt={project.title}
+  208 |                     fill {
+  digest: '1230590368'
+}
+⨯ ReferenceError: Image is not defined
+    at <unknown> (app\page.tsx:205:20)
+    at Array.map (<anonymous>)
+    at HomePage (app\page.tsx:201:29)
+  203 |               <Link href={project.href} className="block">
+  204 |                 <div className="relative aspect-[4/3] overflow-hidden bg-secondary mb-5 b...
+> 205 |                   <Image
+      |                    ^
+  206 |                     src={project.image}
+  207 |                     alt={project.title}
+  208 |                     fill {
+  digest: '1230590368'
+}
+⨯ ReferenceError: Image is not defined
+    at <unknown> (app\page.tsx:205:20)
+    at Array.map (<anonymous>)
+    at HomePage (app\page.tsx:201:29)
+  203 |               <Link href={project.href} className="block">
+  204 |                 <div className="relative aspect-[4/3] overflow-hidden bg-secondary mb-5 b...
+> 205 |                   <Image
+      |                    ^
+  206 |                     src={project.image}
+  207 |                     alt={project.title}
+  208 |                     fill {
+  digest: '1230590368'
+}
+⨯ ReferenceError: Image is not defined
+    at <unknown> (app\page.tsx:205:20)
+    at Array.map (<anonymous>)
+    at HomePage (app\page.tsx:201:29)
+  203 |               <Link href={project.href} className="block">
+  204 |                 <div className="relative aspect-[4/3] overflow-hidden bg-secondary mb-5 b...
+> 205 |                   <Image
+      |                    ^
+  206 |                     src={project.image}
+  207 |                     alt={project.title}
+  208 |                     fill {
+  digest: '1230590368'
+}
+⨯ ReferenceError: Image is not defined
+    at <unknown> (app\page.tsx:205:20)
+    at Array.map (<anonymous>)
+    at HomePage (app\page.tsx:201:29)
+  203 |               <Link href={project.href} className="block">
+  204 |                 <div className="relative aspect-[4/3] overflow-hidden bg-secondary mb-5 b...
+> 205 |                   <Image
+      |                    ^
+  206 |                     src={project.image}
+  207 |                     alt={project.title}
+  208 |                     fill {
+  digest: '1230590368'
+}
+[browser] Uncaught ReferenceError: Image is not defined
+    at <anonymous> (app\page.tsx:205:20)
+    at Array.map (<anonymous>:1:18)
+    at HomePage (app\page.tsx:201:29)
+    at resolveErrorDev (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_compiled_react-server-dom-turbopack_0-bnmap._.js:1919:105)
+    at processFullStringRow (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_compiled_react-server-dom-turbopack_0-bnmap._.js:2434:29)
+    at processFullBinaryRow (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_compiled_react-server-dom-turbopack_0-bnmap._.js:2393:9)
+    at processBinaryChunk (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_compiled_react-server-dom-turbopack_0-bnmap._.js:2502:221)
+    at progress (file://C:/Users/hirat/Documents/New project 5/Shimohigoshi-laboratory-website/.next/dev/static/chunks/0kic_next_dist_compiled_react-server-dom-turbopack_0-bnmap._.js:2689:13)
+  203 |               <Link href={project.href} className="block">
+  204 |                 <div className="relative aspect-[4/3] overflow-hidden bg-secondary mb-5 b...
+> 205 |                   <Image
+      |                    ^
+  206 |                     src={project.image}
+  207 |                     alt={project.title}
+  208 |                     fill
+⨯ ReferenceError: Image is not defined
+    at <unknown> (app\page.tsx:205:20)
+    at Array.map (<anonymous>)
+    at HomePage (app\page.tsx:201:29)
+  203 |               <Link href={project.href} className="block">
+  204 |                 <div className="relative aspect-[4/3] overflow-hidden bg-secondary mb-5 b...
+> 205 |                   <Image
+      |                    ^
+  206 |                     src={project.image}
+  207 |                     alt={project.title}
+  208 |                     fill {
+  digest: '1230590368'
+}

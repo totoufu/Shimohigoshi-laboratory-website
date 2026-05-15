@@ -5,7 +5,7 @@
 
 :root {
   /* Architecture lab palette: off-white background, near-black text, warm grey neutrals, terracotta accent */
-  --background: oklch(0.98 0.004 80);
+  --background: #f8f3ea;
   --foreground: oklch(0.12 0 0);
   --card: oklch(0.96 0.004 80);
   --card-foreground: oklch(0.12 0 0);
@@ -17,7 +17,6 @@
   --secondary-foreground: oklch(0.12 0 0);
   --muted: oklch(0.93 0.005 80);
   --muted-foreground: oklch(0.48 0 0);
-  /* Terracotta accent */
   --accent: oklch(0.58 0.09 42);
   --accent-foreground: oklch(0.98 0.004 80);
   --destructive: oklch(0.577 0.245 27.325);
@@ -42,8 +41,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-inter), 'Inter', sans-serif;
-  --font-serif: var(--font-dm-serif), 'DM Serif Display', Georgia, serif;
+  --font-sans: var(--font-montserrat), 'Montserrat', 'Arial Narrow', sans-serif;
+  --font-serif: var(--font-montserrat), 'Montserrat', 'Arial Narrow', sans-serif;
   --font-mono: 'Geist Mono', 'Geist Mono Fallback';
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -87,7 +86,34 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
-    @apply bg-background text-foreground;
+    @apply text-foreground;
+    position: relative;
+    background-color: var(--background);
+    background-attachment: fixed;
+  }
+
+  body::before {
+    content: none;
+  }
+
+  body > * {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+@layer utilities {
+  .font-jp {
+    font-family: var(--font-zen-kaku-gothic-new), "Zen Kaku Gothic New", sans-serif;
+    font-weight: 400;
+  }
+
+  .font-display {
+    font-family: var(--font-montserrat), "Montserrat", "Arial Narrow", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
   }
 }

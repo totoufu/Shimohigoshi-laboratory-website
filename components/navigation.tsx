@@ -20,27 +20,25 @@ export function Navigation() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background border-b border-border">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background/82 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between h-14">
-          {/* Wordmark */}
           <Link href="/" className="flex flex-col leading-none group">
             <span className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground font-sans">
               Hosei University
             </span>
-            <span className="text-sm tracking-[0.06em] font-semibold text-foreground uppercase">
-              Shimohigoshi Lab
+            <span className="font-display text-[11px] text-foreground">
+              Architectural and Urban Space Lab
             </span>
           </Link>
 
-          {/* Desktop nav */}
           <nav className="hidden md:flex items-center gap-8" aria-label="Main navigation">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "text-[11px] tracking-[0.14em] uppercase font-medium transition-colors",
+                  "text-[11px] tracking-[0.1em] font-medium transition-colors",
                   pathname === link.href
                     ? "text-accent"
                     : "text-muted-foreground hover:text-foreground"
@@ -51,7 +49,6 @@ export function Navigation() {
             ))}
           </nav>
 
-          {/* Mobile hamburger */}
           <button
             className="md:hidden flex flex-col gap-[5px] p-1"
             onClick={() => setMenuOpen(!menuOpen)}
@@ -74,9 +71,8 @@ export function Navigation() {
         </div>
       </div>
 
-      {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden bg-background border-t border-border px-6 py-6">
+        <div className="md:hidden bg-background/92 backdrop-blur-md border-t border-border px-6 py-6">
           <nav className="flex flex-col gap-5" aria-label="Mobile navigation">
             {navLinks.map((link) => (
               <Link
@@ -84,7 +80,7 @@ export function Navigation() {
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
                 className={cn(
-                  "text-[11px] tracking-[0.18em] uppercase font-medium transition-colors",
+                  "text-[11px] tracking-[0.1em] font-medium transition-colors",
                   pathname === link.href
                     ? "text-accent"
                     : "text-muted-foreground hover:text-foreground"

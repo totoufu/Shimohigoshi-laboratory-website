@@ -66,7 +66,7 @@ const competitions = [
 
 export default function CompetitionsPage() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-transparent text-foreground">
       <Navigation />
 
       {/* Page header */}

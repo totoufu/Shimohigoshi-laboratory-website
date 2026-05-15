@@ -34,7 +34,7 @@ const graduate = [
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-transparent text-foreground">
       <Navigation />
 
       {/* Page header */}

@@ -5,47 +5,57 @@ import { Footer } from "@/components/footer"
 const projects = [
   {
     id: "01",
-    title: "Collective Housing in Itabashi",
+    title: "ZAGプロジェクト",
     year: "2024",
-    category: "Housing",
-    location: "Itabashi, Tokyo",
-    collaborators: "Shimohigoshi K., Tanaka R., Mori S.",
+    category: "Self Build",
+    location: "鎌倉市材木座",
+    collaborators: "下吹越研究室 学生メンバー",
     description:
-      "A study in shared living for a mixed-age community in Tokyo's northwestern wards. The project proposes a series of small dwellings organised around shared gardens and communal thresholds, exploring the boundary between private and collective life.",
-    image: "/images/project-01.jpg",
+      "鎌倉市材木座の住宅に併設するガレージを、学生が設計からセルフビルドまで行ったプロジェクトです。",
+    image: "/images/project-zag.png",
   },
   {
     id: "02",
-    title: "Community Center, Musashino",
+    title: "T邸ゾリンガーラメラアーチ",
     year: "2023",
-    category: "Public Architecture",
-    location: "Musashino, Tokyo",
-    collaborators: "Shimohigoshi K., Ito Y.",
+    category: "Wood Structure",
+    location: "東京都内",
+    collaborators: "下吹越研究室",
     description:
-      "A public gathering space for a residential neighbourhood, organised around a central courtyard. The programme integrates a library, workshop rooms, and a café, woven together by a single continuous circulation path under a folded concrete roof.",
-    image: "/images/project-02.jpg",
+      "ゾリンガーシステムを用いて、フラワーアーチを制作した木構造のプロジェクトです。",
+    image: "/images/project-zollinger-arch.png",
   },
   {
     id: "03",
-    title: "Tokyo Urban Fabric Study",
+    title: "お地蔵様プロジェクト",
     year: "2023",
-    category: "Urban Research",
-    location: "Chiyoda, Shinjuku, Taito, Tokyo",
-    collaborators: "Shimohigoshi K., Nakamura H., Suzuki A.",
+    category: "Reconstruction",
+    location: "東北地方",
+    collaborators: "下吹越研究室",
     description:
-      "A research-led mapping project tracing the micro-structure of three central Tokyo districts. The work produces a comparative atlas of block patterns, street networks, and dwelling types, revealing the layered logic of the city's organic growth.",
-    image: "/images/project-03.jpg",
+      "東日本大震災で流出した祠とお地蔵様を再建した、地域と関わる実践プロジェクトです。",
+    image: "/images/project-ojizo.png",
+  },
+  {
+    id: "04",
+    title: "「アルヴァ・アールトとフィンランド」展",
+    year: "2022",
+    category: "Exhibition",
+    location: "展示会場",
+    collaborators: "下吹越研究室",
+    description:
+      "フィンランドの自然や生活を、アアルト建築を通して紹介した展示プロジェクトです。",
+    image: "/images/project-aalto.png",
   },
 ]
 
-const categories = ["All", "Housing", "Public Architecture", "Urban Research", "Installation"]
+const categories = ["All", "Self Build", "Wood Structure", "Reconstruction", "Exhibition"]
 
 export default function ProjectsPage() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-transparent text-foreground">
       <Navigation />
 
-      {/* Page header */}
       <div className="pt-14">
         <div className="max-w-7xl mx-auto px-6 lg:px-12 py-20 md:py-28">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
@@ -55,19 +65,17 @@ export default function ProjectsPage() {
               </p>
             </div>
             <div className="md:col-span-7">
-              <h1 className="font-serif text-4xl md:text-5xl text-foreground leading-tight text-balance">
+              <h1 className="text-4xl md:text-5xl text-foreground leading-tight text-balance">
                 Project Archive
               </h1>
               <p className="mt-6 text-sm text-muted-foreground leading-relaxed max-w-xl">
-                A record of design and research projects produced by the laboratory —
-                spanning housing, public architecture, urban studies, and installation.
+                A record of design and research projects produced by the laboratory.
               </p>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Category filter */}
       <div className="max-w-7xl mx-auto px-6 lg:px-12 mb-16">
         <div className="flex flex-wrap gap-3 border-t border-border pt-6">
           {categories.map((cat) => (
@@ -85,7 +93,6 @@ export default function ProjectsPage() {
         </div>
       </div>
 
-      {/* Project list */}
       <section className="max-w-7xl mx-auto px-6 lg:px-12 pb-20 md:pb-28">
         <div className="flex flex-col gap-24">
           {projects.map((project, i) => (
@@ -95,17 +102,15 @@ export default function ProjectsPage() {
                   i % 2 === 1 ? "md:[&>*:first-child]:order-2" : ""
                 }`}
               >
-                {/* Image */}
                 <div className="relative aspect-[4/3] overflow-hidden bg-secondary">
                   <Image
                     src={project.image}
                     alt={project.title}
                     fill
-                    className="object-cover grayscale hover:grayscale-0 transition-all duration-500"
+                    className="object-cover"
                   />
                 </div>
 
-                {/* Info */}
                 <div className="flex flex-col justify-center">
                   <div className="flex items-baseline justify-between mb-6">
                     <span className="text-[10px] tracking-widest text-muted-foreground">
@@ -115,10 +120,10 @@ export default function ProjectsPage() {
                       {project.category}
                     </span>
                   </div>
-                  <h2 className="font-serif text-2xl md:text-3xl text-foreground leading-snug mb-4 text-balance">
+                  <h2 className="font-jp text-2xl md:text-3xl text-foreground leading-[1.7] mb-4 text-balance">
                     {project.title}
                   </h2>
-                  <p className="text-sm text-muted-foreground leading-relaxed mb-6">
+                  <p className="font-jp text-sm text-muted-foreground leading-[2] mb-6">
                     {project.description}
                   </p>
                   <div className="border-t border-border pt-4 grid grid-cols-2 gap-4">
@@ -132,13 +137,13 @@ export default function ProjectsPage() {
                       <p className="text-[10px] tracking-[0.14em] uppercase text-muted-foreground mb-1">
                         Location
                       </p>
-                      <p className="text-xs text-foreground">{project.location}</p>
+                      <p className="font-jp text-xs text-foreground">{project.location}</p>
                     </div>
                     <div className="col-span-2">
                       <p className="text-[10px] tracking-[0.14em] uppercase text-muted-foreground mb-1">
                         Team
                       </p>
-                      <p className="text-xs text-foreground">{project.collaborators}</p>
+                      <p className="font-jp text-xs text-foreground">{project.collaborators}</p>
                     </div>
                   </div>
                 </div>

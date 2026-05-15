@@ -1,26 +1,24 @@
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
-import { DM_Serif_Display } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
-import './globals.css'
+import type { Metadata } from "next"
+import { Montserrat, Zen_Kaku_Gothic_New } from "next/font/google"
+import { Analytics } from "@vercel/analytics/next"
+import "./globals.css"
 
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  variable: "--font-montserrat",
 })
 
-const dmSerifDisplay = DM_Serif_Display({
-  subsets: ['latin'],
-  weight: ['400'],
-  style: ['normal', 'italic'],
-  variable: '--font-dm-serif',
+const zenKakuGothicNew = Zen_Kaku_Gothic_New({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-zen-kaku-gothic-new",
 })
 
 export const metadata: Metadata = {
-  title: 'Shimohigoshi Laboratory — Hosei University',
+  title: "Architectural and Urban Space Laboratory | Hosei University",
   description:
-    'Shimohigoshi Laboratory, Department of Architecture, Hosei University. Research in architecture, urbanism, and design practice.',
-  generator: 'v0.app',
+    "Architectural and Urban Space Laboratory, Department of Architecture, Hosei University. Research in architecture, urban space, and design practice.",
+  generator: "v0.app",
 }
 
 export default function RootLayout({
@@ -30,9 +28,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="bg-background">
-      <body className={`${inter.variable} ${dmSerifDisplay.variable} font-sans antialiased`}>
+      <body
+        className={`${montserrat.variable} ${zenKakuGothicNew.variable} font-sans antialiased`}
+      >
         {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )
