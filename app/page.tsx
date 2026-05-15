@@ -45,6 +45,16 @@ const heroSlides = [
 
 const featuredProjects = [
   {
+    id: "06",
+    title: "The Gateプロジェクト",
+    year: "2025",
+    category: "Research Project",
+    image: "/images/gate/imgi_1_rectangle_large_type_2_b26b0205337aa53382681f4523cd6d2e.png",
+    href: "/projects/09",
+    description:
+      "2025年度の「五感の建築」研究会では、ル・コルビュジエのラ・トゥーレット修道院にある正方形の門（Gate）を舞台に、五感が応答する建築の構造を1/10模型制作を通して可視化しました。",
+  },
+  {
     id: "01",
     title: "五感の建築",
     year: "2024",
