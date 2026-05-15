@@ -21,10 +21,18 @@ const members = [
 ]
 
 const students = [
-  { course: "修士 2年", names: ["中村 陽一"] },
-  { course: "修士 1年", names: ["田中 希紘", "大部 雄希", "三浦 惟久馬"] },
-  { course: "キャリア修士 3年", names: ["陳 怡華"] },
-  { course: "学部 4年", names: ["片山 遼", "CHEN PEIKAI", "赤津 佳歩", "興井 かなみ", "小林 寛菜", "小山 泰星", "近藤 結月", "佐藤 珠怜", "鈴木 李彩", "津田 梓", "野澤 凜", "平田 萌登", "宮地 夏生", "横田 裕己", "吉田 論"] }
+  {
+    course: "修士 2年",
+    names: ["横田 裕己", "宮地 夏生", "小山 泰星", "津田 梓", "吉田 論", "佐藤 珠怜", "平田 萌登"]
+  },
+  {
+    course: "修士 1年",
+    names: ["小森 空", "松島 ひなた", "三浦 慶祐", "大塚 健太朗", "清水 慈元", "梶ヶ谷 友花", "苟 笑鋭", "田村 光"]
+  },
+  {
+    course: "学部 4年",
+    names: ["加藤 潤", "髙田 彩加", "柳澤 潤", "井上 幹大", "石井 寛也", "大木 陽人", "成瀨 公紀", "野澤 大樹", "溝口 天授", "三好 侑良", "椋木 ひろか", "尹 崇豪"]
+  }
 ]
 
 export default function AboutPage() {
@@ -97,7 +105,7 @@ export default function AboutPage() {
       {/* Members Section */}
       <section className="max-w-7xl mx-auto px-6 lg:px-12 pb-20 md:pb-28">
         <h2 className="font-display text-[10px] tracking-[0.2em] uppercase text-muted-foreground mb-10">
-          Lab Members (2024)
+          Lab Members (2025)
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {students.map((group, i) => (
