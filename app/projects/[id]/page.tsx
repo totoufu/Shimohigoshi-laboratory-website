@@ -73,7 +73,7 @@ export default async function ProjectDetail({ params }: { params: Promise<{ id: 
 
         {/* Content Section */}
         <div className="max-w-3xl mx-auto mb-24">
-          <div className="space-y-8 font-jp text-[15px] md:text-[16px] text-foreground leading-[2.2]">
+          <div className="space-y-8 font-jp text-[15px] md:text-[16px] text-foreground leading-[2.2] mb-12">
             {project.content.map((paragraph, idx) => {
               // Note links for 五感の建築
               if (paragraph.startsWith("http")) {
@@ -104,6 +104,29 @@ export default async function ProjectDetail({ params }: { params: Promise<{ id: 
               return <p key={idx}>{paragraph}</p>
             })}
           </div>
+
+          {/* Additional Links */}
+          {project.links && project.links.length > 0 && (
+            <div className="border-t border-border pt-8 mt-12">
+              <p className="font-display text-[10px] tracking-[0.14em] uppercase text-muted-foreground mb-4">
+                Related Links
+              </p>
+              <div className="space-y-3">
+                {project.links.map((link, idx) => (
+                  <a 
+                    key={idx}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 font-jp text-sm text-foreground hover:text-accent transition-colors w-fit"
+                  >
+                    <span className="w-1.5 h-1.5 rounded-full bg-accent" />
+                    <span className="underline underline-offset-4 decoration-border hover:decoration-accent">{link.title}</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
 
         {/* Image Gallery */}
