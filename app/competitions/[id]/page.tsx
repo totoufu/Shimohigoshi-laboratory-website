@@ -1,0 +1,111 @@
+import Image from "next/image"
+import Link from "next/link"
+import { notFound } from "next/navigation"
+import { Navigation } from "@/components/navigation"
+import { Footer } from "@/components/footer"
+import { competitions } from "@/app/data/competitions"
+
+export function generateStaticParams() {
+  return competitions.map((project) => ({
+    id: project.id,
+  }))
+}
+
+export default async function CompetitionDetail({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+  const project = competitions.find((p) => p.id === id)
+
+  if (!project) {
+    notFound()
+  }
+
+  return (
+    <div className="min-h-screen bg-transparent text-foreground">
+      <Navigation />
+
+      <div className="pt-24 pb-16 px-6 lg:px-12 max-w-5xl mx-auto">
+        <header className="mb-16">
+          <div className="flex items-baseline gap-4 mb-4">
+            <span className="font-display text-[12px] tracking-widest text-muted-foreground">
+              {project.id}
+            </span>
+            <span className="font-display text-[12px] tracking-[0.14em] uppercase text-accent">
+              {project.category}
+            </span>
+          </div>
+          <h1 className="font-jp text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.5] mb-8 text-balance">
+            {project.title}
+          </h1>
+
+          <div className="border-t border-b border-border py-6 grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div>
+              <p className="font-display text-[10px] tracking-[0.14em] uppercase text-muted-foreground mb-1">
+                Year
+              </p>
+              <p className="font-display text-sm text-foreground">{project.year}</p>
+            </div>
+            <div>
+              <p className="font-display text-[10px] tracking-[0.14em] uppercase text-muted-foreground mb-1">
+                Location
+              </p>
+              <p className="font-jp text-sm text-foreground">{project.location}</p>
+            </div>
+            <div className="col-span-2 md:col-span-2">
+              <p className="font-display text-[10px] tracking-[0.14em] uppercase text-muted-foreground mb-1">
+                Collaborators
+              </p>
+              <p className="font-jp text-sm text-foreground">{project.collaborators}</p>
+            </div>
+          </div>
+        </header>
+
+        <div className="relative aspect-[16/9] md:aspect-[2/1] overflow-hidden mb-16 bg-secondary">
+          <Image
+            src={project.image}
+            alt={project.title}
+            fill
+            className="object-cover"
+            priority
+          />
+        </div>
+
+        <div className="max-w-3xl mx-auto mb-24">
+          <div className="space-y-8 font-jp text-[15px] md:text-[16px] text-foreground leading-[2.2]">
+            {project.content.map((paragraph, idx) => (
+              <p key={idx}>{paragraph}</p>
+            ))}
+          </div>
+        </div>
+
+        {project.images && project.images.length > 1 && (
+          <div className="border-t border-border pt-16 mb-24">
+            <h3 className="font-display text-xl mb-10 text-center uppercase tracking-widest text-muted-foreground">Gallery</h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+              {project.images.map((imgUrl, idx) => (
+                <div key={idx} className="relative aspect-square overflow-hidden bg-secondary">
+                  <Image
+                    src={imgUrl}
+                    alt={`${project.title} gallery image ${idx + 1}`}
+                    fill
+                    className="object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <div className="text-center">
+          <Link 
+            href="/competitions" 
+            className="inline-block font-display text-[12px] tracking-[0.2em] uppercase text-muted-foreground hover:text-foreground transition-colors border-b border-transparent hover:border-foreground pb-1"
+          >
+            ← Back to Competitions
+          </Link>
+        </div>
+      </div>
+
+      <Footer />
+    </div>
+  )
+}

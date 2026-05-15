@@ -1,68 +1,8 @@
 import Image from "next/image"
+import Link from "next/link"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
-
-const researchAreas = [
-  {
-    index: "01",
-    title: "都市形態学",
-    description:
-      "We study the spatial structure of Japanese cities through morphological analysis, mapping street networks, block patterns, lot configurations, and building types.",
-    keywords: ["Tokyo", "Density", "Typomorphology", "Historical mapping"],
-  },
-  {
-    index: "02",
-    title: "集合住宅研究",
-    description:
-      "From post-war danchi to contemporary co-housing, the laboratory investigates modes of collective dwelling, their spatial organisation, social life, and capacity to adapt over time.",
-    keywords: ["Danchi", "Co-housing", "Dwelling", "Social space"],
-  },
-  {
-    index: "03",
-    title: "建築類型論",
-    description:
-      "Typological research examines the deep grammar of building types and compares them across cultures and periods.",
-    keywords: ["Type theory", "Comparative study", "History", "Form"],
-  },
-  {
-    index: "04",
-    title: "設計実践とリサーチ",
-    description:
-      "The laboratory integrates design work into its research agenda and reflects on the relationship between academic knowledge and built practice.",
-    keywords: ["Research by design", "Studio", "Method", "Practice"],
-  },
-]
-
-const selectedPublications = [
-  {
-    year: "2025",
-    authors: "Shimohigoshi, K., Tanaka, R.",
-    title: "Block Subdivision and Dwelling Density in Postwar Tokyo",
-    journal: "Journal of Architecture and Urbanism",
-    volume: "49(2), pp. 112-128",
-  },
-  {
-    year: "2024",
-    authors: "Shimohigoshi, K., Mori, S., Ito, Y.",
-    title: "Danchi Typology and Its Contemporary Transformations",
-    journal: "AIJ Journal of Architecture and Planning",
-    volume: "89(818), pp. 45-60",
-  },
-  {
-    year: "2023",
-    authors: "Shimohigoshi, K.",
-    title: "Towards an Architecture of the Ordinary: Type, Repetition, and Variation",
-    journal: "Architectural Theory Review",
-    volume: "27(1), pp. 3-22",
-  },
-  {
-    year: "2022",
-    authors: "Shimohigoshi, K., Nakamura, H.",
-    title: "Street-level Domesticity in Commercial Districts of Central Tokyo",
-    journal: "Urban Morphology",
-    volume: "26(2), pp. 99-115",
-  },
-]
+import { researchItems } from "@/app/data/research"
 
 export default function ResearchPage() {
   return (
@@ -73,96 +13,80 @@ export default function ResearchPage() {
         <div className="max-w-7xl mx-auto px-6 lg:px-12 py-20 md:py-28">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
             <div className="md:col-span-3">
-              <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
+              <p className="font-display text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
                 Research
               </p>
             </div>
             <div className="md:col-span-7">
-              <h1 className="text-4xl md:text-5xl text-foreground leading-tight text-balance">
-                Research Themes &amp; Publications
+              <h1 className="font-display text-[22px] md:text-[42px] lg:text-[54px] text-foreground leading-[1.45] text-balance">
+                Research Archive
               </h1>
-              <p className="mt-6 text-sm text-muted-foreground leading-relaxed max-w-xl">
-                The laboratory pursues long-form research in architecture and urbanism, combining analytical methods with design inquiry.
+              <p className="font-jp mt-6 text-sm text-muted-foreground leading-relaxed max-w-xl">
+                下吹越研究室における建築・都市空間に関する調査研究活動のアーカイブです。
               </p>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 lg:px-12 mb-20">
-        <div className="relative w-full h-[50vh] overflow-hidden">
-          <Image
-            src="/images/research-01.jpg"
-            alt="Research drawings at Shimohigoshi Laboratory"
-            fill
-            className="object-cover grayscale"
-          />
-        </div>
-      </div>
-
       <section className="max-w-7xl mx-auto px-6 lg:px-12 pb-20 md:pb-28">
-        <div className="border-t border-border mb-0">
-          {researchAreas.map((area) => (
-            <div
-              key={area.index}
-              className="grid grid-cols-1 md:grid-cols-12 gap-6 py-10 border-b border-border"
-            >
-              <div className="md:col-span-1">
-                <span className="text-[10px] tracking-widest text-muted-foreground">
-                  {area.index}
-                </span>
-              </div>
-              <div className="md:col-span-4">
-                <h2 className="font-jp text-xl text-foreground">{area.title}</h2>
-              </div>
-              <div className="md:col-span-5">
-                <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-                  {area.description}
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {area.keywords.map((kw) => (
-                    <span
-                      key={kw}
-                      className="text-[10px] tracking-[0.14em] uppercase border border-border px-2 py-1 text-muted-foreground"
-                    >
-                      {kw}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
+        <div className="flex flex-col gap-24">
+          {researchItems.map((project, i) => (
+            <article key={project.id} className="group">
+              <Link href={`/research/${project.id}`}>
+                <div
+                  className={`grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-start ${
+                    i % 2 === 1 ? "md:[&>*:first-child]:order-2" : ""
+                  }`}
+                >
+                  <div className="relative aspect-[4/3] overflow-hidden bg-secondary">
+                    <Image
+                      src={project.image}
+                      alt={project.title}
+                      fill
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
 
-      <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="border-t border-border" />
-      </div>
-      <section className="max-w-7xl mx-auto px-6 lg:px-12 py-20 md:py-28">
-        <h2 className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground mb-12">
-          Selected Publications
-        </h2>
-        <div className="flex flex-col">
-          {selectedPublications.map((pub, i) => (
-            <div
-              key={i}
-              className="grid grid-cols-1 md:grid-cols-12 gap-4 py-6 border-t border-border last:border-b"
-            >
-              <span className="md:col-span-1 text-[10px] tracking-widest text-muted-foreground">
-                {pub.year}
-              </span>
-              <div className="md:col-span-11">
-                <p className="text-[11px] text-muted-foreground tracking-wide mb-1">
-                  {pub.authors}
-                </p>
-                <p className="text-base text-foreground leading-snug mb-1">
-                  {pub.title}
-                </p>
-                <p className="text-xs text-muted-foreground">
-                  <em>{pub.journal}</em>, {pub.volume}
-                </p>
-              </div>
-            </div>
+                  <div className="flex flex-col justify-center">
+                    <div className="flex items-baseline justify-between mb-6">
+                      <span className="font-display text-[10px] tracking-widest text-muted-foreground">
+                        {project.id}
+                      </span>
+                      <span className="font-display text-[10px] tracking-[0.14em] uppercase text-accent">
+                        {project.category}
+                      </span>
+                    </div>
+                    <h2 className="font-jp text-2xl md:text-3xl text-foreground leading-[1.7] mb-4 text-balance group-hover:text-primary transition-colors">
+                      {project.title}
+                    </h2>
+                    <p className="font-jp text-sm text-muted-foreground leading-[2] mb-6">
+                      {project.description}
+                    </p>
+                    <div className="border-t border-border pt-4 grid grid-cols-2 gap-4">
+                      <div>
+                        <p className="font-display text-[10px] tracking-[0.14em] uppercase text-muted-foreground mb-1">
+                          Year
+                        </p>
+                        <p className="font-display text-xs text-foreground">{project.year}</p>
+                      </div>
+                      <div>
+                        <p className="font-display text-[10px] tracking-[0.14em] uppercase text-muted-foreground mb-1">
+                          Location
+                        </p>
+                        <p className="font-jp text-xs text-foreground">{project.location}</p>
+                      </div>
+                      <div className="col-span-2">
+                        <p className="font-display text-[10px] tracking-[0.14em] uppercase text-muted-foreground mb-1">
+                          Team
+                        </p>
+                        <p className="font-jp text-xs text-foreground">{project.collaborators}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </Link>
+            </article>
           ))}
         </div>
       </section>

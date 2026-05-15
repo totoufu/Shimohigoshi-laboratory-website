@@ -48,11 +48,11 @@ export function Footer() {
               Contact
             </p>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              shimohigoshi-lab@hosei.ac.jp
+              hoseishimolab@gmail.com
             </p>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              2-17-1 Fujimi, Chiyoda-ku<br />
-              Tokyo 102-8160, Japan
+              〒162-0843<br />
+              東京都新宿区市谷田町2-33
             </p>
           </div>
         </div>

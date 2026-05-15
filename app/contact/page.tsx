@@ -6,79 +6,57 @@ export default function ContactPage() {
     <div className="min-h-screen bg-transparent text-foreground">
       <Navigation />
 
-      {/* Page header */}
       <div className="pt-14">
         <div className="max-w-7xl mx-auto px-6 lg:px-12 py-20 md:py-28">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
             <div className="md:col-span-3">
-              <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
+              <p className="font-display text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
                 Contact
               </p>
             </div>
             <div className="md:col-span-7">
-              <h1 className="font-serif text-4xl md:text-5xl text-foreground leading-tight text-balance">
+              <h1 className="font-display text-[22px] md:text-[42px] lg:text-[54px] text-foreground leading-[1.45] text-balance">
                 Get in Touch
               </h1>
-              <p className="mt-6 text-sm text-muted-foreground leading-relaxed max-w-xl">
-                We welcome enquiries from prospective graduate students, collaborators,
-                and institutions. Please reach out via email for all general
-                correspondence.
+              <p className="font-jp mt-6 text-sm text-muted-foreground leading-relaxed max-w-xl">
+                研究室への問い合わせ、ゼミ見学、大学院入試、研究生の出願を希望される方は、
+                下記メールアドレスまでお気軽にご連絡ください。
               </p>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Contact info + form */}
       <section className="max-w-7xl mx-auto px-6 lg:px-12 pb-20 md:pb-28">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-16 border-t border-border pt-16">
           {/* Info */}
           <div className="md:col-span-4 flex flex-col gap-10">
             <div>
-              <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground mb-3">
-                Address
-              </p>
-              <p className="text-sm text-foreground leading-relaxed">
-                Shimohigoshi Laboratory<br />
-                Department of Architecture<br />
-                Faculty of Engineering and Design<br />
-                Hosei University<br />
-                2-17-1 Fujimi, Chiyoda-ku<br />
-                Tokyo 102-8160, Japan
-              </p>
-            </div>
-
-            <div>
-              <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground mb-3">
+              <p className="font-display text-[10px] tracking-[0.2em] uppercase text-muted-foreground mb-3">
                 Email
               </p>
               <a
-                href="mailto:shimohigoshi-lab@hosei.ac.jp"
-                className="text-sm text-foreground hover:text-accent transition-colors"
+                href="mailto:hoseishimolab@gmail.com"
+                className="font-display text-sm text-foreground hover:text-accent transition-colors"
               >
-                shimohigoshi-lab@hosei.ac.jp
+                hoseishimolab@gmail.com
               </a>
             </div>
 
             <div>
-              <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground mb-3">
-                Office Hours
+              <p className="font-display text-[10px] tracking-[0.2em] uppercase text-muted-foreground mb-3">
+                Address
               </p>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                Monday &ndash; Friday<br />
-                10:00 &ndash; 17:00 JST<br />
-                <span className="text-[11px] text-muted-foreground/70">(During academic semester)</span>
+              <p className="font-jp text-sm text-foreground leading-relaxed">
+                法政大学 市ヶ谷キャンパス 市谷田町校舎（デザイン工学部）<br />
+                〒162-0843<br />
+                東京都新宿区市谷田町2-33
               </p>
             </div>
 
-            <div>
-              <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground mb-3">
-                Admissions
-              </p>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                Prospective graduate students are encouraged to review our research
-                before contacting. We accept applications through the Hosei University
-                Graduate School admissions process.
+            <div className="pt-4 border-t border-border">
+              <p className="font-jp text-[11px] text-muted-foreground leading-relaxed">
+                ※ゼミ見学や入学希望の方は、事前にメールにてご連絡をお願いいたします。
               </p>
             </div>
           </div>
@@ -90,32 +68,32 @@ export default function ContactPage() {
                 <div className="flex flex-col gap-2">
                   <label
                     htmlFor="name"
-                    className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground"
+                    className="font-display text-[10px] tracking-[0.2em] uppercase text-muted-foreground"
                   >
-                    Name
+                    Name / お名前
                   </label>
                   <input
                     id="name"
                     type="text"
                     name="name"
                     required
-                    className="bg-transparent border-b border-border pb-2 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-foreground transition-colors"
-                    placeholder="Your full name"
+                    className="bg-transparent border-b border-border pb-2 font-jp text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-foreground transition-colors"
+                    placeholder="Your name"
                   />
                 </div>
                 <div className="flex flex-col gap-2">
                   <label
                     htmlFor="email"
-                    className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground"
+                    className="font-display text-[10px] tracking-[0.2em] uppercase text-muted-foreground"
                   >
-                    Email
+                    Email / メールアドレス
                   </label>
                   <input
                     id="email"
                     type="email"
                     name="email"
                     required
-                    className="bg-transparent border-b border-border pb-2 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-foreground transition-colors"
+                    className="bg-transparent border-b border-border pb-2 font-display text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-foreground transition-colors"
                     placeholder="your@email.com"
                   />
                 </div>
@@ -124,32 +102,32 @@ export default function ContactPage() {
               <div className="flex flex-col gap-2">
                 <label
                   htmlFor="subject"
-                  className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground"
+                  className="font-display text-[10px] tracking-[0.2em] uppercase text-muted-foreground"
                 >
-                  Subject
+                  Subject / 件名
                 </label>
                 <input
                   id="subject"
                   type="text"
                   name="subject"
-                  className="bg-transparent border-b border-border pb-2 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-foreground transition-colors"
-                  placeholder="Reason for contact"
+                  className="bg-transparent border-b border-border pb-2 font-jp text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-foreground transition-colors"
+                  placeholder="Inquiry subject"
                 />
               </div>
 
               <div className="flex flex-col gap-2">
                 <label
                   htmlFor="message"
-                  className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground"
+                  className="font-display text-[10px] tracking-[0.2em] uppercase text-muted-foreground"
                 >
-                  Message
+                  Message / 本文
                 </label>
                 <textarea
                   id="message"
                   name="message"
                   rows={6}
                   required
-                  className="bg-transparent border-b border-border pb-2 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-foreground transition-colors resize-none"
+                  className="bg-transparent border-b border-border pb-2 font-jp text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-foreground transition-colors resize-none"
                   placeholder="Your message"
                 />
               </div>
@@ -157,7 +135,7 @@ export default function ContactPage() {
               <div>
                 <button
                   type="submit"
-                  className="text-[10px] tracking-[0.2em] uppercase bg-foreground text-primary-foreground px-8 py-3 hover:bg-accent transition-colors"
+                  className="font-display text-[10px] tracking-[0.2em] uppercase bg-foreground text-primary-foreground px-10 py-4 hover:bg-accent transition-colors"
                 >
                   Send Message
                 </button>

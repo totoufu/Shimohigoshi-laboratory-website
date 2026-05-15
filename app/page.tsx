@@ -46,41 +46,51 @@ const heroSlides = [
 const featuredProjects = [
   {
     id: "01",
+    title: "五感の建築",
+    year: "2024",
+    category: "Research Project",
+    image: "/images/五感の建築-1024x538.jpg",
+    href: "/projects/01",
+    description:
+      "2024年の1年間を通して行った「五感の建築」プロジェクト。緊張と緩和、光のコントラスト、設計者と観測者など多角的な視点から建築空間における五感の体験を探求しました。各班の研究報告はnoteにて公開されています。",
+  },
+  {
+    id: "02",
     title: "ZAGプロジェクト",
     year: "2024",
     category: "Self Build",
-    image: "/images/project-zag.png",
-    href: "/projects",
+    image: "/images/project_ZAG-1.png",
+    href: "/projects/02",
     description:
       "鎌倉市材木座の住宅に併設するガレージを、学生が設計からセルフビルドまで行ったプロジェクトです。",
   },
   {
-    id: "02",
+    id: "03",
     title: "T邸ゾリンガーラメラアーチ",
     year: "2023",
     category: "Wood Structure",
     image: "/images/project-zollinger-arch.png",
-    href: "/projects",
+    href: "/projects/03",
     description:
       "ゾリンガーシステムを用いて、フラワーアーチを制作した木構造のプロジェクトです。",
   },
   {
-    id: "03",
+    id: "04",
     title: "お地蔵様プロジェクト",
     year: "2023",
     category: "Reconstruction",
-    image: "/images/project-ojizo.png",
-    href: "/projects",
+    image: "/images/project_OJ-1.png",
+    href: "/projects/04",
     description:
       "東日本大震災で流出した祠とお地蔵様を再建した、地域と関わる実践プロジェクトです。",
   },
   {
-    id: "04",
+    id: "05",
     title: "「アルヴァ・アールトとフィンランド」展",
     year: "2022",
     category: "Exhibition",
-    image: "/images/project-aalto.png",
-    href: "/projects",
+    image: "/images/project_alvar_aalto-1.png",
+    href: "/projects/05",
     description:
       "フィンランドの自然や生活を、アアルト建築を通して紹介した展示プロジェクトです。",
   },
@@ -88,51 +98,59 @@ const featuredProjects = [
 
 const researchThemes = [
   {
-    index: "I",
-    title: "都市形態学",
+    id: "01",
+    title: "フランスゼミ旅行",
+    image: "/images/hero-01.jpg",
+    href: "/research/05",
     description:
-      "Analysis of spatial patterns in Japanese metropolitan areas through density, infrastructure, and social change.",
+      "フランスの近現代建築を巡るゼミ旅行。ル・コルビュジエをはじめとする建築家たちの作品を実際に体験し、空間と光の関係を身体で学ぶフィールドワークです",
   },
   {
-    index: "II",
-    title: "集合住宅研究",
+    id: "02",
+    title: "鎌倉のささいなふるまいの気づきを記録する",
+    image: "/images/research_wps-1.png",
+    href: "/research/02",
     description:
-      "Investigation into modes of shared living, from post-war danchi to contemporary co-housing models.",
+      "山と海に囲まれた都市「鎌倉」を舞台に、滑川を軸に住宅から滲み出るふるまいが都市の中でどう変化しているのかを調査・分析し、鎌倉の都市構造を読み解くプロジェクトです。",
   },
   {
-    index: "III",
-    title: "建築類型論",
+    id: "03",
+    title: "ルイス・カーン「フィッシャー邸」研究",
+    image: "/images/research_architects-1.png",
+    href: "/research/03",
     description:
-      "Comparative studies of building types across climates, cultures, and periods.",
+      "建築家の作品や図面などの資料を詳細にリサーチし、設計思想を読み解きます。2020年にはコロナ禍を契機に、これからの家のあり方を探るべく「フィッシャー邸」の映像作品を制作しました。",
   },
   {
-    index: "IV",
-    title: "設計実践とリサーチ",
+    id: "04",
+    title: "六角鬼丈「クレバスの家」調査研究",
+    image: "/images/research_architects-4.png",
+    href: "/research/04",
     description:
-      "Exploring how the laboratory and the studio inform and transform each other.",
+      "新建築住宅特集企画からの依頼により、六角鬼丈氏の自邸『クレバスの家』を調査研究しました。クレバスがもたらす光のグラデーションを中心に分析を行っています。",
   },
 ]
 
 const latestNews = [
   {
     date: "2025 / 05",
-    title: "Paper published in Journal of Architecture and Urbanism",
-    tag: "Publication",
-  },
-  {
-    date: "2025 / 03",
-    title: "First Prize, Japan Architectural Design Competition 2025",
-    tag: "Award",
-  },
-  {
-    date: "2025 / 01",
-    title: "Lab open day - Spring semester exhibition",
-    tag: "Event",
+    title: "下吹越研究室のWebサイトをリニューアルしました",
+    tag: "News",
   },
   {
     date: "2024 / 12",
-    title: "Invited lecture at University of Tokyo, Graduate School",
-    tag: "Lecture",
+    title: "「五感の建築」プロジェクトの研究報告をnoteにまとめました",
+    tag: "Publication",
+  },
+  {
+    date: "2024 / 10",
+    title: "各班の研究報告（江の浦測候所・鶴岡邸など）を順次公開",
+    tag: "Research",
+  },
+  {
+    date: "2023 / 07",
+    title: "ニュース&トピックス 更新のお知らせ",
+    tag: "Update",
   },
 ]
 
@@ -244,24 +262,32 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
-            {researchThemes.map((theme, i) => (
-              <div
-                key={theme.index}
-                className={`p-8 ${
-                  i % 2 === 0 ? "md:border-r border-black/10" : ""
-                } ${i < 2 ? "border-b border-black/10" : ""}`}
-              >
-                <span className="text-xs text-foreground/55 tracking-widest">
-                  {theme.index}
-                </span>
-                <h3 className="font-jp text-xl text-foreground mt-2 mb-3">
-                  {theme.title}
-                </h3>
-                <p className="text-sm text-foreground/72 leading-relaxed">
-                  {theme.description}
-                </p>
-              </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+            {researchThemes.map((theme) => (
+              <article key={theme.id} className="group">
+                <Link href={theme.href} className="block">
+                  <div className="relative aspect-[4/5] overflow-hidden">
+                    <Image
+                      src={theme.image}
+                      alt={theme.title}
+                      fill
+                      className="object-cover"
+                    />
+                    <div className="absolute inset-0 bg-white/0 transition-colors duration-300 group-hover:bg-white/72" />
+                    <div className="absolute inset-x-0 bottom-0 p-5 text-foreground opacity-0 translate-y-3 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
+                      <p className="text-[10px] tracking-[0.16em] uppercase mb-2 text-foreground/75">
+                        Research / {theme.id}
+                      </p>
+                      <h3 className="font-jp text-lg leading-[1.6] mb-2">
+                        {theme.title}
+                      </h3>
+                      <p className="font-jp text-xs leading-[1.9] text-foreground/80">
+                        {theme.description}
+                      </p>
+                    </div>
+                  </div>
+                </Link>
+              </article>
             ))}
           </div>
         </div>
